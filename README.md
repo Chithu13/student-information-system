@@ -1,0 +1,4 @@
+“My project is a Student Information System developed using React, Node.js, and MongoDB. It allows users to add student details like personal information, location, and subject-wise marks. The system automatically calculates total and average marks, generates an acknowledgement number, and allows users to retrieve student data using that acknowledgement number and phone number.”
+In this project, I implemented a form with validation for name, mobile number, email, and address. I also created dynamic dropdowns for district, taluk, and village where selecting a taluk automatically updates the village and district.
+For marks, I added multiple subjects dynamically with add and delete options. Based on marks, remarks like fail, pass, good, very good, and excellent are automatically generated.
+I also included captcha validation before submission.”
